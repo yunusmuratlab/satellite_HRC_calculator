@@ -1,0 +1,2 @@
+cd C:\Users\yunus\Desktop\python_Code_folder\satellite_HRC_calculator
+python -m PyInstaller --clean --noconfirm --onedir --name SatelliteHrcCalculator --collect-all streamlit --collect-all plotly --collect-all pandas --collect-all numpy --collect-all altair --add-data "satellite_HRC_calculator.py;." launcher.py
